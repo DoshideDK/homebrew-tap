@@ -7,3 +7,17 @@ Personal Homebrew tap for DoshideDK's macOS apps and CLI tools.
 ```bash
 brew tap DoshideDK/tap
 ```
+
+## Available Casks
+
+### Clipaste
+
+```bash
+brew install --cask DoshideDK/tap/clipaste
+```
+
+Upgrade:
+
+```bash
+brew upgrade --cask DoshideDK/tap/clipaste
+```
