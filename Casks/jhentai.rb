@@ -9,10 +9,8 @@ cask "jhentai" do
 
   app "jhentai.app"
 
-  postflight do
-    system_command "/usr/bin/xattr",
-                   args: ["-cr", "#{appdir}/jhentai.app"],
-                   sudo: false
+  postflight_steps do
+    run "/usr/bin/xattr", args: ["-cr", "{{appdir}}/jhentai.app"]
   end
 
   zap trash: [

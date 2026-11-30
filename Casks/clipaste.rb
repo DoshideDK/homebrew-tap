@@ -11,10 +11,8 @@ cask "clipaste" do
 
   app "Clipaste.app"
 
-  postflight do
-    system_command "/usr/bin/xattr",
-                   args: ["-cr", "#{appdir}/Clipaste.app"],
-                   sudo: false
+  postflight_steps do
+    run "/usr/bin/xattr", args: ["-cr", "{{appdir}}/Clipaste.app"]
   end
 
   zap trash: [
