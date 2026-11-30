@@ -21,3 +21,15 @@ Upgrade:
 ```bash
 brew upgrade --cask DoshideDK/tap/clipaste
 ```
+
+### JHenTai
+
+```bash
+brew install --cask DoshideDK/tap/jhentai
+```
+
+Upgrade:
+
+```bash
+brew upgrade --cask DoshideDK/tap/jhentai
+```
