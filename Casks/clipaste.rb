@@ -7,7 +7,7 @@ cask "clipaste" do
   desc "Native macOS clipboard manager (personal fork build)"
   homepage "https://github.com/DoshideDK/Clipaste"
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "Clipaste.app"
 

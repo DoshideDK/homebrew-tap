@@ -7,8 +7,6 @@ cask "jhentai" do
   desc "Cross-platform E-Hentai/ExHentai client built with Flutter"
   homepage "https://github.com/jiangtian616/JHenTai"
 
-  depends_on macos: ">= :catalina"
-
   app "jhentai.app"
 
   postflight do
